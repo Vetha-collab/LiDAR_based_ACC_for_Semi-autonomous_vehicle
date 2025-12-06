@@ -1,0 +1,16 @@
+[1.532s] Invoking command in '/home/sridharan/rplidar_ws/build/lidar_cluster': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/lidar_cluster/build --no-deps
+[2.094s] running develop
+[2.380s] running egg_info
+[2.410s] writing lidar_cluster.egg-info/PKG-INFO
+[2.410s] writing dependency_links to lidar_cluster.egg-info/dependency_links.txt
+[2.411s] writing entry points to lidar_cluster.egg-info/entry_points.txt
+[2.412s] writing requirements to lidar_cluster.egg-info/requires.txt
+[2.413s] writing top-level names to lidar_cluster.egg-info/top_level.txt
+[2.483s] reading manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+[2.484s] writing manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+[2.526s] running build_ext
+[2.526s] Creating /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar-cluster.egg-link (link to .)
+[2.527s] Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster
+[2.528s] 
+[2.528s] Installed /home/sridharan/rplidar_ws/build/lidar_cluster
+[2.640s] Invoked command in '/home/sridharan/rplidar_ws/build/lidar_cluster' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/lidar_cluster/build --no-deps

@@ -1,0 +1,20 @@
+[2.970s] Invoking command in '/home/sridharan/rplidar_ws/src/lidar_cluster': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_cluster build --build-base /home/sridharan/rplidar_ws/build/lidar_cluster/build install --record /home/sridharan/rplidar_ws/build/lidar_cluster/install.log --single-version-externally-managed
+[3.811s] running egg_info
+[3.847s] writing ../../build/lidar_cluster/lidar_cluster.egg-info/PKG-INFO
+[3.848s] writing dependency_links to ../../build/lidar_cluster/lidar_cluster.egg-info/dependency_links.txt
+[3.849s] writing entry points to ../../build/lidar_cluster/lidar_cluster.egg-info/entry_points.txt
+[3.850s] writing requirements to ../../build/lidar_cluster/lidar_cluster.egg-info/requires.txt
+[3.851s] writing top-level names to ../../build/lidar_cluster/lidar_cluster.egg-info/top_level.txt
+[3.921s] reading manifest file '../../build/lidar_cluster/lidar_cluster.egg-info/SOURCES.txt'
+[3.924s] writing manifest file '../../build/lidar_cluster/lidar_cluster.egg-info/SOURCES.txt'
+[3.926s] running build
+[3.929s] running build_py
+[3.930s] running install
+[3.944s] running install_lib
+[3.988s] running install_egg_info
+[4.015s] removing '/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar_cluster-0.0.0-py3.12.egg-info' (and everything under it)
+[4.016s] Copying ../../build/lidar_cluster/lidar_cluster.egg-info to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar_cluster-0.0.0-py3.12.egg-info
+[4.017s] running install_scripts
+[4.248s] Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster
+[4.248s] writing list of installed files to '/home/sridharan/rplidar_ws/build/lidar_cluster/install.log'
+[4.405s] Invoked command in '/home/sridharan/rplidar_ws/src/lidar_cluster' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_cluster build --build-base /home/sridharan/rplidar_ws/build/lidar_cluster/build install --record /home/sridharan/rplidar_ws/build/lidar_cluster/install.log --single-version-externally-managed

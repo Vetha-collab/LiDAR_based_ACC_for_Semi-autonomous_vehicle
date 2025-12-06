@@ -1,0 +1,36 @@
+[1.662s] Invoking command in '/home/sridharan/rplidar_ws/build/scan_range_filter': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/sridharan/rplidar_ws/build/scan_range_filter/build
+[2.074s] running develop
+[2.330s] Removing /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan-range-filter.egg-link (link to .)
+[2.418s] Invoked command in '/home/sridharan/rplidar_ws/build/scan_range_filter' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/sridharan/rplidar_ws/build/scan_range_filter/build
+[2.420s] Invoking command in '/home/sridharan/rplidar_ws/src/scan_range_filter': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/scan_range_filter build --build-base /home/sridharan/rplidar_ws/build/scan_range_filter/build install --record /home/sridharan/rplidar_ws/build/scan_range_filter/install.log --single-version-externally-managed
+[2.742s] running egg_info
+[2.765s] writing ../../build/scan_range_filter/scan_range_filter.egg-info/PKG-INFO
+[2.765s] writing dependency_links to ../../build/scan_range_filter/scan_range_filter.egg-info/dependency_links.txt
+[2.766s] writing entry points to ../../build/scan_range_filter/scan_range_filter.egg-info/entry_points.txt
+[2.767s] writing requirements to ../../build/scan_range_filter/scan_range_filter.egg-info/requires.txt
+[2.767s] writing top-level names to ../../build/scan_range_filter/scan_range_filter.egg-info/top_level.txt
+[2.820s] reading manifest file '../../build/scan_range_filter/scan_range_filter.egg-info/SOURCES.txt'
+[2.821s] writing manifest file '../../build/scan_range_filter/scan_range_filter.egg-info/SOURCES.txt'
+[2.821s] running build
+[2.821s] running build_py
+[2.821s] creating /home/sridharan/rplidar_ws/build/scan_range_filter/build
+[2.822s] creating /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib
+[2.822s] creating /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter
+[2.822s] copying scan_range_filter/scan_range_filter_node.py -> /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter
+[2.822s] copying scan_range_filter/__init__.py -> /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter
+[2.822s] copying scan_range_filter/scan_range_angle_filter_node.py -> /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter
+[2.822s] running install
+[2.832s] running install_lib
+[2.855s] creating /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter
+[2.855s] copying /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter/scan_range_filter_node.py -> /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter
+[2.855s] copying /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter/__init__.py -> /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter
+[2.855s] copying /home/sridharan/rplidar_ws/build/scan_range_filter/build/lib/scan_range_filter/scan_range_angle_filter_node.py -> /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter
+[2.856s] byte-compiling /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter/scan_range_filter_node.py to scan_range_filter_node.cpython-312.pyc
+[2.857s] byte-compiling /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter/__init__.py to __init__.cpython-312.pyc
+[2.857s] byte-compiling /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter/scan_range_angle_filter_node.py to scan_range_angle_filter_node.cpython-312.pyc
+[2.859s] running install_egg_info
+[2.884s] Copying ../../build/scan_range_filter/scan_range_filter.egg-info to /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter-0.0.0-py3.12.egg-info
+[2.885s] running install_scripts
+[3.063s] Installing filter_node script to /home/sridharan/rplidar_ws/install/scan_range_filter/lib/scan_range_filter
+[3.063s] writing list of installed files to '/home/sridharan/rplidar_ws/build/scan_range_filter/install.log'
+[3.145s] Invoked command in '/home/sridharan/rplidar_ws/src/scan_range_filter' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/scan_range_filter build --build-base /home/sridharan/rplidar_ws/build/scan_range_filter/build install --record /home/sridharan/rplidar_ws/build/scan_range_filter/install.log --single-version-externally-managed

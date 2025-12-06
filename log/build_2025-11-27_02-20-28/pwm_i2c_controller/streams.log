@@ -1,0 +1,16 @@
+[3.401s] Invoking command in '/home/sridharan/rplidar_ws/build/pwm_i2c_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/pwm_i2c_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/pwm_i2c_controller/build --no-deps
+[4.183s] running develop
+[4.750s] running egg_info
+[4.797s] writing pwm_i2c_controller.egg-info/PKG-INFO
+[4.798s] writing dependency_links to pwm_i2c_controller.egg-info/dependency_links.txt
+[4.801s] writing entry points to pwm_i2c_controller.egg-info/entry_points.txt
+[4.807s] writing requirements to pwm_i2c_controller.egg-info/requires.txt
+[4.814s] writing top-level names to pwm_i2c_controller.egg-info/top_level.txt
+[4.963s] reading manifest file 'pwm_i2c_controller.egg-info/SOURCES.txt'
+[4.963s] writing manifest file 'pwm_i2c_controller.egg-info/SOURCES.txt'
+[5.025s] running build_ext
+[5.027s] Creating /home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages/pwm-i2c-controller.egg-link (link to .)
+[5.032s] Installing pwm_from_scan script to /home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/pwm_i2c_controller
+[5.032s] 
+[5.033s] Installed /home/sridharan/rplidar_ws/build/pwm_i2c_controller
+[5.283s] Invoked command in '/home/sridharan/rplidar_ws/build/pwm_i2c_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/pwm_i2c_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/pwm_i2c_controller/build --no-deps

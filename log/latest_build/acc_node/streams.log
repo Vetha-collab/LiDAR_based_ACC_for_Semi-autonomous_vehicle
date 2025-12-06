@@ -1,0 +1,17 @@
+[3.384s] Invoking command in '/home/sridharan/rplidar_ws/build/acc_node': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data
+[4.067s] running develop
+[4.359s] running egg_info
+[4.386s] writing acc_node.egg-info/PKG-INFO
+[4.386s] writing dependency_links to acc_node.egg-info/dependency_links.txt
+[4.387s] writing entry points to acc_node.egg-info/entry_points.txt
+[4.396s] writing requirements to acc_node.egg-info/requires.txt
+[4.398s] writing top-level names to acc_node.egg-info/top_level.txt
+[4.462s] reading manifest file 'acc_node.egg-info/SOURCES.txt'
+[4.465s] writing manifest file 'acc_node.egg-info/SOURCES.txt'
+[4.510s] running build_ext
+[4.510s] Creating /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc-node.egg-link (link to .)
+[4.513s] Installing acc_node script to /home/sridharan/rplidar_ws/install/acc_node/bin
+[4.518s] 
+[4.518s] Installed /home/sridharan/rplidar_ws/build/acc_node
+[4.518s] running symlink_data
+[5.379s] Invoked command in '/home/sridharan/rplidar_ws/build/acc_node' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data

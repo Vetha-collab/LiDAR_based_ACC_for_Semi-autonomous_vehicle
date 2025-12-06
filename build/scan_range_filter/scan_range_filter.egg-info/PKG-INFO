@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: scan-range-filter
+Version: 0.0.0
+Summary: ROS2 package for filtering Lidar scan ranges
+Maintainer: sridharans-1884
+Maintainer-email: sridharans-1884@todo.todo
+License: Apache License 2.0

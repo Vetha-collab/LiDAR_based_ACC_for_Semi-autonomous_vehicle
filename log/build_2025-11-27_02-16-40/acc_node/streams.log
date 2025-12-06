@@ -1,0 +1,21 @@
+[2.979s] Invoking command in '/home/sridharan/rplidar_ws/src/acc_node': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/acc_node build --build-base /home/sridharan/rplidar_ws/build/acc_node/build install --record /home/sridharan/rplidar_ws/build/acc_node/install.log --single-version-externally-managed install_data
+[3.774s] running egg_info
+[3.801s] writing ../../build/acc_node/acc_node.egg-info/PKG-INFO
+[3.802s] writing dependency_links to ../../build/acc_node/acc_node.egg-info/dependency_links.txt
+[3.806s] writing entry points to ../../build/acc_node/acc_node.egg-info/entry_points.txt
+[3.807s] writing requirements to ../../build/acc_node/acc_node.egg-info/requires.txt
+[3.816s] writing top-level names to ../../build/acc_node/acc_node.egg-info/top_level.txt
+[3.890s] reading manifest file '../../build/acc_node/acc_node.egg-info/SOURCES.txt'
+[3.891s] writing manifest file '../../build/acc_node/acc_node.egg-info/SOURCES.txt'
+[3.891s] running build
+[3.891s] running build_py
+[3.891s] running install
+[3.901s] running install_lib
+[3.930s] running install_data
+[3.930s] running install_egg_info
+[3.976s] removing '/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node-0.0.0-py3.12.egg-info' (and everything under it)
+[3.977s] Copying ../../build/acc_node/acc_node.egg-info to /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node-0.0.0-py3.12.egg-info
+[3.979s] running install_scripts
+[4.224s] Installing acc_node script to /home/sridharan/rplidar_ws/install/acc_node/bin
+[4.224s] writing list of installed files to '/home/sridharan/rplidar_ws/build/acc_node/install.log'
+[4.493s] Invoked command in '/home/sridharan/rplidar_ws/src/acc_node' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/acc_node build --build-base /home/sridharan/rplidar_ws/build/acc_node/build install --record /home/sridharan/rplidar_ws/build/acc_node/install.log --single-version-externally-managed install_data

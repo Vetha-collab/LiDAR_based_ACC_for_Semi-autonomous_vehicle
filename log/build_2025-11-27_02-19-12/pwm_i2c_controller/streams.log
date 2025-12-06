@@ -1,0 +1,20 @@
+[3.280s] Invoking command in '/home/sridharan/rplidar_ws/src/pwm_i2c_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/pwm_i2c_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_i2c_controller build --build-base /home/sridharan/rplidar_ws/build/pwm_i2c_controller/build install --record /home/sridharan/rplidar_ws/build/pwm_i2c_controller/install.log --single-version-externally-managed
+[3.902s] running egg_info
+[3.946s] writing ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/PKG-INFO
+[3.947s] writing dependency_links to ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/dependency_links.txt
+[3.954s] writing entry points to ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/entry_points.txt
+[3.954s] writing requirements to ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/requires.txt
+[3.955s] writing top-level names to ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/top_level.txt
+[4.028s] reading manifest file '../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/SOURCES.txt'
+[4.029s] writing manifest file '../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info/SOURCES.txt'
+[4.029s] running build
+[4.029s] running build_py
+[4.029s] running install
+[4.040s] running install_lib
+[4.070s] running install_egg_info
+[4.102s] removing '/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages/pwm_i2c_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[4.102s] Copying ../../build/pwm_i2c_controller/pwm_i2c_controller.egg-info to /home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages/pwm_i2c_controller-0.0.0-py3.12.egg-info
+[4.102s] running install_scripts
+[4.399s] Installing pwm_from_scan script to /home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/pwm_i2c_controller
+[4.400s] writing list of installed files to '/home/sridharan/rplidar_ws/build/pwm_i2c_controller/install.log'
+[4.717s] Invoked command in '/home/sridharan/rplidar_ws/src/pwm_i2c_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/pwm_i2c_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pwm_i2c_controller build --build-base /home/sridharan/rplidar_ws/build/pwm_i2c_controller/build install --record /home/sridharan/rplidar_ws/build/pwm_i2c_controller/install.log --single-version-externally-managed

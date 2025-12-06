@@ -1,0 +1,61 @@
+[0.000000] (-) TimerEvent: {}
+[0.003023] (-) JobUnselected: {'identifier': 'acc_node'}
+[0.004255] (-) JobUnselected: {'identifier': 'pwm_i2c_controller'}
+[0.005100] (-) JobUnselected: {'identifier': 'scan_range_filter'}
+[0.005267] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.005324] (lidar_cluster) JobQueued: {'identifier': 'lidar_cluster', 'dependencies': OrderedDict()}
+[0.005700] (lidar_cluster) JobStarted: {'identifier': 'lidar_cluster'}
+[0.099358] (-) TimerEvent: {}
+[0.199812] (-) TimerEvent: {}
+[0.300341] (-) TimerEvent: {}
+[0.400851] (-) TimerEvent: {}
+[0.501193] (-) TimerEvent: {}
+[0.601729] (-) TimerEvent: {}
+[0.702099] (-) TimerEvent: {}
+[0.802413] (-) TimerEvent: {}
+[0.902726] (-) TimerEvent: {}
+[1.003025] (-) TimerEvent: {}
+[1.103322] (-) TimerEvent: {}
+[1.203635] (-) TimerEvent: {}
+[1.303945] (-) TimerEvent: {}
+[1.404340] (-) TimerEvent: {}
+[1.504792] (-) TimerEvent: {}
+[1.515319] (lidar_cluster) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/sridharan/rplidar_ws/build/lidar_cluster/build', '--no-deps', 'symlink_data'], 'cwd': '/home/sridharan/rplidar_ws/build/lidar_cluster', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'sridharan', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sridharan', 'OLDPWD': '/home/sridharan/rplidar_ws', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1782', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/sridharan/rplidar_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'sridharan', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'sridharan', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/sridharan/rplidar_ws/install/acc_node/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/sridharan-desktop:@/tmp/.ICE-unix/1747,unix/sridharan-desktop:/tmp/.ICE-unix/1747', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/48c6d4ae_cc4e_49e9_9ad3_c55777b5a944', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.Z26DG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.133', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/sllidar_ros2:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/sridharan/rplidar_ws/build/lidar_cluster', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:/home/sridharan/rplidar_ws/build/scan_range_filter:/home/sridharan/rplidar_ws/build/pwm_i2c_controller:/home/sridharan/rplidar_ws/build/lidar_cluster:/home/sridharan/rplidar_ws/build/acc_node:/home/sridharan/rplidar_ws/install/pwm_i2c_controller/lib/python3.12/site-packages:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/sridharan/rplidar_ws/install/sllidar_ros2:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.604905] (-) TimerEvent: {}
+[1.705248] (-) TimerEvent: {}
+[1.805562] (-) TimerEvent: {}
+[1.905874] (-) TimerEvent: {}
+[2.006200] (-) TimerEvent: {}
+[2.045145] (lidar_cluster) StdoutLine: {'line': b'running develop\n'}
+[2.106318] (-) TimerEvent: {}
+[2.206687] (-) TimerEvent: {}
+[2.307006] (-) TimerEvent: {}
+[2.401506] (lidar_cluster) StdoutLine: {'line': b'running egg_info\n'}
+[2.401780] (lidar_cluster) StdoutLine: {'line': b'creating lidar_cluster.egg-info\n'}
+[2.407070] (-) TimerEvent: {}
+[2.430791] (lidar_cluster) StdoutLine: {'line': b'writing lidar_cluster.egg-info/PKG-INFO\n'}
+[2.431225] (lidar_cluster) StdoutLine: {'line': b'writing dependency_links to lidar_cluster.egg-info/dependency_links.txt\n'}
+[2.431490] (lidar_cluster) StdoutLine: {'line': b'writing entry points to lidar_cluster.egg-info/entry_points.txt\n'}
+[2.431674] (lidar_cluster) StdoutLine: {'line': b'writing requirements to lidar_cluster.egg-info/requires.txt\n'}
+[2.431797] (lidar_cluster) StdoutLine: {'line': b'writing top-level names to lidar_cluster.egg-info/top_level.txt\n'}
+[2.431970] (lidar_cluster) StdoutLine: {'line': b"writing manifest file 'lidar_cluster.egg-info/SOURCES.txt'\n"}
+[2.483795] (lidar_cluster) StdoutLine: {'line': b"reading manifest file 'lidar_cluster.egg-info/SOURCES.txt'\n"}
+[2.484671] (lidar_cluster) StdoutLine: {'line': b"writing manifest file 'lidar_cluster.egg-info/SOURCES.txt'\n"}
+[2.507140] (-) TimerEvent: {}
+[2.515768] (lidar_cluster) StdoutLine: {'line': b'running build_ext\n'}
+[2.516043] (lidar_cluster) StdoutLine: {'line': b'Creating /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar-cluster.egg-link (link to .)\n'}
+[2.516989] (lidar_cluster) StdoutLine: {'line': b'Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster\n'}
+[2.517422] (lidar_cluster) StdoutLine: {'line': b'\n'}
+[2.517527] (lidar_cluster) StdoutLine: {'line': b'Installed /home/sridharan/rplidar_ws/build/lidar_cluster\n'}
+[2.517651] (lidar_cluster) StdoutLine: {'line': b'running symlink_data\n'}
+[2.517766] (lidar_cluster) StdoutLine: {'line': b'creating /home/sridharan/rplidar_ws/install/lidar_cluster/share/ament_index\n'}
+[2.517891] (lidar_cluster) StdoutLine: {'line': b'creating /home/sridharan/rplidar_ws/install/lidar_cluster/share/ament_index/resource_index\n'}
+[2.517975] (lidar_cluster) StdoutLine: {'line': b'creating /home/sridharan/rplidar_ws/install/lidar_cluster/share/ament_index/resource_index/packages\n'}
+[2.518073] (lidar_cluster) StdoutLine: {'line': b'symbolically linking /home/sridharan/rplidar_ws/build/lidar_cluster/resource/lidar_cluster -> /home/sridharan/rplidar_ws/install/lidar_cluster/share/ament_index/resource_index/packages\n'}
+[2.518181] (lidar_cluster) StdoutLine: {'line': b'creating /home/sridharan/rplidar_ws/install/lidar_cluster/share/lidar_cluster/launch\n'}
+[2.518287] (lidar_cluster) StdoutLine: {'line': b'symbolically linking /home/sridharan/rplidar_ws/build/lidar_cluster/launch/full_system.launch.py -> /home/sridharan/rplidar_ws/install/lidar_cluster/share/lidar_cluster/launch\n'}
+[2.518396] (lidar_cluster) StdoutLine: {'line': b'symbolically linking /home/sridharan/rplidar_ws/build/lidar_cluster/package.xml -> /home/sridharan/rplidar_ws/install/lidar_cluster/share/lidar_cluster\n'}
+[2.607315] (-) TimerEvent: {}
+[2.633513] (lidar_cluster) CommandEnded: {'returncode': 0}
+[2.649035] (lidar_cluster) JobEnded: {'identifier': 'lidar_cluster', 'rc': 0}
+[2.650535] (-) EventReactorShutdown: {}

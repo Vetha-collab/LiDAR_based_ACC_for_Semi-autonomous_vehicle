@@ -1,0 +1,2 @@
+[console_scripts]
+filter_node = scan_range_filter.scan_range_angle_filter_node:main

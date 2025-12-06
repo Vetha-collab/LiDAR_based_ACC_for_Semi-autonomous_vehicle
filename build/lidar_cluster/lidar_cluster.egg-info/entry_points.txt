@@ -1,0 +1,2 @@
+[console_scripts]
+scan_cluster = lidar_cluster.scan_cluster:main

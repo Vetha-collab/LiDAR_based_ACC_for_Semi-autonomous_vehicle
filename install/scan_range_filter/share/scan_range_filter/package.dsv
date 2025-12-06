@@ -1,0 +1,9 @@
+source;share/scan_range_filter/hook/pythonpath.ps1
+source;share/scan_range_filter/hook/pythonpath.dsv
+source;share/scan_range_filter/hook/pythonpath.sh
+source;share/scan_range_filter/hook/ament_prefix_path.ps1
+source;share/scan_range_filter/hook/ament_prefix_path.dsv
+source;share/scan_range_filter/hook/ament_prefix_path.sh
+source;../../build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.ps1
+source;../../build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.dsv
+source;../../build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.sh

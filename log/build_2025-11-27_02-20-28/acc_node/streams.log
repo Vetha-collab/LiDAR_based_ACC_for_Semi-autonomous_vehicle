@@ -1,0 +1,19 @@
+[3.410s] Invoking command in '/home/sridharan/rplidar_ws/build/acc_node': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data --force
+[4.313s] running develop
+[4.834s] running egg_info
+[4.902s] writing acc_node.egg-info/PKG-INFO
+[4.902s] writing dependency_links to acc_node.egg-info/dependency_links.txt
+[4.909s] writing entry points to acc_node.egg-info/entry_points.txt
+[4.910s] writing requirements to acc_node.egg-info/requires.txt
+[4.911s] writing top-level names to acc_node.egg-info/top_level.txt
+[5.049s] reading manifest file 'acc_node.egg-info/SOURCES.txt'
+[5.049s] writing manifest file 'acc_node.egg-info/SOURCES.txt'
+[5.133s] running build_ext
+[5.134s] Creating /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc-node.egg-link (link to .)
+[5.134s] Installing acc_node script to /home/sridharan/rplidar_ws/install/acc_node/bin
+[5.134s] 
+[5.134s] Installed /home/sridharan/rplidar_ws/build/acc_node
+[5.138s] running symlink_data
+[5.139s] symbolically linking /home/sridharan/rplidar_ws/build/acc_node/resource/acc_node -> /home/sridharan/rplidar_ws/install/acc_node/share/ament_index/resource_index/packages
+[5.139s] symbolically linking /home/sridharan/rplidar_ws/build/acc_node/package.xml -> /home/sridharan/rplidar_ws/install/acc_node/share/acc_node
+[5.360s] Invoked command in '/home/sridharan/rplidar_ws/build/acc_node' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data --force

@@ -1,0 +1,2 @@
+[console_scripts]
+acc_node = acc_node.acc_node:main

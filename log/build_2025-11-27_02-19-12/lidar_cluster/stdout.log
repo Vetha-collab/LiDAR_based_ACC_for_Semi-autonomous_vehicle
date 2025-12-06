@@ -1,0 +1,18 @@
+running egg_info
+writing ../../build/lidar_cluster/lidar_cluster.egg-info/PKG-INFO
+writing dependency_links to ../../build/lidar_cluster/lidar_cluster.egg-info/dependency_links.txt
+writing entry points to ../../build/lidar_cluster/lidar_cluster.egg-info/entry_points.txt
+writing requirements to ../../build/lidar_cluster/lidar_cluster.egg-info/requires.txt
+writing top-level names to ../../build/lidar_cluster/lidar_cluster.egg-info/top_level.txt
+reading manifest file '../../build/lidar_cluster/lidar_cluster.egg-info/SOURCES.txt'
+writing manifest file '../../build/lidar_cluster/lidar_cluster.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_egg_info
+removing '/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar_cluster-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/lidar_cluster/lidar_cluster.egg-info to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar_cluster-0.0.0-py3.12.egg-info
+running install_scripts
+Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster
+writing list of installed files to '/home/sridharan/rplidar_ws/build/lidar_cluster/install.log'

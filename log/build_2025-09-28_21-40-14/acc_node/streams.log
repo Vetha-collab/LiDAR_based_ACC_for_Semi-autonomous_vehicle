@@ -1,0 +1,24 @@
+[1.790s] Invoking command in '/home/sridharan/rplidar_ws/build/acc_node': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data
+[2.403s] running develop
+[2.742s] running egg_info
+[2.746s] creating acc_node.egg-info
+[2.789s] writing acc_node.egg-info/PKG-INFO
+[2.789s] writing dependency_links to acc_node.egg-info/dependency_links.txt
+[2.790s] writing entry points to acc_node.egg-info/entry_points.txt
+[2.790s] writing requirements to acc_node.egg-info/requires.txt
+[2.790s] writing top-level names to acc_node.egg-info/top_level.txt
+[2.790s] writing manifest file 'acc_node.egg-info/SOURCES.txt'
+[2.867s] reading manifest file 'acc_node.egg-info/SOURCES.txt'
+[2.869s] writing manifest file 'acc_node.egg-info/SOURCES.txt'
+[2.902s] running build_ext
+[2.902s] Creating /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc-node.egg-link (link to .)
+[2.903s] Installing acc_node script to /home/sridharan/rplidar_ws/install/acc_node/bin
+[2.903s] 
+[2.903s] Installed /home/sridharan/rplidar_ws/build/acc_node
+[2.904s] running symlink_data
+[2.904s] creating /home/sridharan/rplidar_ws/install/acc_node/share/ament_index
+[2.904s] creating /home/sridharan/rplidar_ws/install/acc_node/share/ament_index/resource_index
+[2.904s] creating /home/sridharan/rplidar_ws/install/acc_node/share/ament_index/resource_index/packages
+[2.905s] symbolically linking /home/sridharan/rplidar_ws/build/acc_node/resource/acc_node -> /home/sridharan/rplidar_ws/install/acc_node/share/ament_index/resource_index/packages
+[2.905s] symbolically linking /home/sridharan/rplidar_ws/build/acc_node/package.xml -> /home/sridharan/rplidar_ws/install/acc_node/share/acc_node
+[3.079s] Invoked command in '/home/sridharan/rplidar_ws/build/acc_node' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data

@@ -1,0 +1,279 @@
+[0.138s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--event-handlers', 'console_direct+']
+[0.138s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=['console_direct+'], ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff98949760>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff98af6330>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff98af6330>>)
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.195s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.195s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sridharan/rplidar_ws'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['cmake', 'python']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'python'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extensions ['python_setup_py']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(pi_setup.sh) by extension 'python_setup_py'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/acc_node) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/acc_node' with type 'ros.ament_python' and name 'acc_node'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/scan_range_filter) by extension 'ros'
+[0.241s] DEBUG:colcon.colcon_core.package_identification:Package 'src/scan_range_filter' with type 'ros.ament_python' and name 'scan_range_filter'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.266s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.266s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.267s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sridharan/rplidar_ws/install/sllidar_ros2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.268s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sridharan/rplidar_ws/install/scan_range_filter' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.268s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/sridharan/rplidar_ws/install/acc_node' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.268s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/sridharan/rplidar_ws/install/sllidar_ros2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.269s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/sridharan/rplidar_ws/install
+[0.272s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[0.273s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'acc_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'acc_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sridharan/rplidar_ws/build/acc_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sridharan/rplidar_ws/install/acc_node', 'merge_install': False, 'path': '/home/sridharan/rplidar_ws/src/acc_node', 'symlink_install': True, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_target' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_clean_cache' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_clean_first' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'cmake_force_configure' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'ament_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'catkin_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'scan_range_filter' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.344s] DEBUG:colcon.colcon_core.verb:Building package 'scan_range_filter' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sridharan/rplidar_ws/build/scan_range_filter', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sridharan/rplidar_ws/install/scan_range_filter', 'merge_install': False, 'path': '/home/sridharan/rplidar_ws/src/scan_range_filter', 'symlink_install': True, 'test_result_base': None}
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.344s] DEBUG:colcon.colcon_core.verb:Building package 'sllidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sridharan/rplidar_ws/build/sllidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sridharan/rplidar_ws/install/sllidar_ros2', 'merge_install': False, 'path': '/home/sridharan/rplidar_ws/src/sllidar_ros2', 'symlink_install': True, 'test_result_base': None}
+[0.345s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.346s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.346s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sridharan/rplidar_ws/src/acc_node' with build type 'ament_python'
+[0.346s] Level 1:colcon.colcon_core.shell:create_environment_hook('acc_node', 'ament_prefix_path')
+[0.356s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/ament_prefix_path.ps1'
+[0.360s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/ament_prefix_path.dsv'
+[0.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/ament_prefix_path.sh'
+[0.363s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.364s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.372s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/sridharan/rplidar_ws/src/scan_range_filter' with build type 'ament_python'
+[0.373s] Level 1:colcon.colcon_core.shell:create_environment_hook('scan_range_filter', 'ament_prefix_path')
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/ament_prefix_path.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/ament_prefix_path.dsv'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/ament_prefix_path.sh'
+[0.376s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.376s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.380s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sridharan/rplidar_ws/src/sllidar_ros2' with build type 'ament_cmake'
+[0.380s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sridharan/rplidar_ws/src/sllidar_ros2'
+[0.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.381s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.720s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sridharan/rplidar_ws/src/acc_node'
+[0.720s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.720s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.061s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'scan_range_filter' doesn't explicitly install a marker in the package index (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[1.062s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'scan_range_filter' doesn't explicitly install the 'package.xml' file (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[1.063s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/sridharan/rplidar_ws/src/scan_range_filter'
+[1.063s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.064s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sridharan/rplidar_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sridharan/rplidar_ws/install/sllidar_ros2
+[2.139s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sridharan/rplidar_ws/build/acc_node': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data
+[2.204s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sridharan/rplidar_ws/build/scan_range_filter': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/scan_range_filter/build --no-deps
+[3.427s] Level 1:colcon.colcon_core.shell:create_environment_hook('acc_node', 'pythonpath_develop')
+[3.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/build/acc_node/share/acc_node/hook/pythonpath_develop.ps1'
+[3.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sridharan/rplidar_ws/build/acc_node' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/acc_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/acc_node/build --no-deps symlink_data
+[3.429s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/build/acc_node/share/acc_node/hook/pythonpath_develop.dsv'
+[3.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/build/acc_node/share/acc_node/hook/pythonpath_develop.sh'
+[3.433s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node' for CMake module files
+[3.433s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node' for CMake config files
+[3.434s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node/lib'
+[3.435s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node/bin'
+[3.435s] Level 1:colcon.colcon_core.shell:create_environment_hook('acc_node', 'path')
+[3.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/path.ps1'
+[3.436s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/path.dsv'
+[3.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/path.sh'
+[3.437s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node/lib/pkgconfig/acc_node.pc'
+[3.437s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages'
+[3.437s] Level 1:colcon.colcon_core.shell:create_environment_hook('acc_node', 'pythonpath')
+[3.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonpath.ps1'
+[3.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonpath.dsv'
+[3.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonpath.sh'
+[3.439s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/acc_node/bin'
+[3.440s] Level 1:colcon.colcon_core.shell:create_environment_hook('acc_node', 'pythonscriptspath')
+[3.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonscriptspath.ps1'
+[3.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonscriptspath.dsv'
+[3.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/hook/pythonscriptspath.sh'
+[3.442s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(acc_node)
+[3.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/package.ps1'
+[3.444s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/package.dsv'
+[3.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/package.sh'
+[3.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/package.bash'
+[3.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/acc_node/share/acc_node/package.zsh'
+[3.451s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sridharan/rplidar_ws/install/acc_node/share/colcon-core/packages/acc_node)
+[3.523s] Level 1:colcon.colcon_core.shell:create_environment_hook('scan_range_filter', 'pythonpath_develop')
+[3.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.ps1'
+[3.524s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sridharan/rplidar_ws/build/scan_range_filter' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/scan_range_filter/build --no-deps
+[3.525s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.dsv'
+[3.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/build/scan_range_filter/share/scan_range_filter/hook/pythonpath_develop.sh'
+[3.526s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter' for CMake module files
+[3.527s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter' for CMake config files
+[3.527s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter/lib'
+[3.527s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter/bin'
+[3.527s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter/lib/pkgconfig/scan_range_filter.pc'
+[3.528s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages'
+[3.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('scan_range_filter', 'pythonpath')
+[3.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/pythonpath.ps1'
+[3.529s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/pythonpath.dsv'
+[3.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/hook/pythonpath.sh'
+[3.530s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/scan_range_filter/bin'
+[3.530s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scan_range_filter)
+[3.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/package.ps1'
+[3.531s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/package.dsv'
+[3.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/package.sh'
+[3.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/package.bash'
+[3.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/scan_range_filter/share/scan_range_filter/package.zsh'
+[3.533s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sridharan/rplidar_ws/install/scan_range_filter/share/colcon-core/packages/scan_range_filter)
+[4.850s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sridharan/rplidar_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sridharan/rplidar_ws/install/sllidar_ros2
+[4.853s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sridharan/rplidar_ws/build/sllidar_ros2 -- -j4 -l4
+[23.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sridharan/rplidar_ws/build/sllidar_ros2 -- -j4 -l4
+[23.191s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sridharan/rplidar_ws/build/sllidar_ros2
+[24.683s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[24.684s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2' for CMake module files
+[24.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sridharan/rplidar_ws/build/sllidar_ros2
+[24.685s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2' for CMake config files
+[24.686s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[24.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[24.687s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[24.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[24.688s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib'
+[24.688s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/bin'
+[24.688s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[24.688s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[24.689s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/bin'
+[24.689s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[24.689s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[24.690s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[24.690s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[24.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[24.691s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sridharan/rplidar_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[24.692s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[24.692s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2' for CMake module files
+[24.693s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2' for CMake config files
+[24.694s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[24.694s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[24.695s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[24.697s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[24.701s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib'
+[24.702s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/bin'
+[24.703s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[24.703s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[24.704s] Level 1:colcon.colcon_core.environment:checking '/home/sridharan/rplidar_ws/install/sllidar_ros2/bin'
+[24.704s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[24.705s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[24.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[24.710s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[24.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[24.712s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sridharan/rplidar_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[24.713s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[24.714s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[24.714s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[24.715s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[24.752s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[24.752s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[24.752s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[24.788s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[24.789s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sridharan/rplidar_ws/install/local_setup.ps1'
+[24.790s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sridharan/rplidar_ws/install/_local_setup_util_ps1.py'
+[24.792s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sridharan/rplidar_ws/install/setup.ps1'
+[24.793s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sridharan/rplidar_ws/install/local_setup.sh'
+[24.795s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sridharan/rplidar_ws/install/_local_setup_util_sh.py'
+[24.796s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sridharan/rplidar_ws/install/setup.sh'
+[24.797s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sridharan/rplidar_ws/install/local_setup.bash'
+[24.798s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sridharan/rplidar_ws/install/setup.bash'
+[24.799s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sridharan/rplidar_ws/install/local_setup.zsh'
+[24.800s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sridharan/rplidar_ws/install/setup.zsh'

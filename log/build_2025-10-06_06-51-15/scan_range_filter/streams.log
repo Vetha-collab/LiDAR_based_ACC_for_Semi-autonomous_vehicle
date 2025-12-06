@@ -1,0 +1,20 @@
+[2.204s] Invoking command in '/home/sridharan/rplidar_ws/src/scan_range_filter': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/scan_range_filter build --build-base /home/sridharan/rplidar_ws/build/scan_range_filter/build install --record /home/sridharan/rplidar_ws/build/scan_range_filter/install.log --single-version-externally-managed
+[2.545s] running egg_info
+[2.569s] writing ../../build/scan_range_filter/scan_range_filter.egg-info/PKG-INFO
+[2.569s] writing dependency_links to ../../build/scan_range_filter/scan_range_filter.egg-info/dependency_links.txt
+[2.572s] writing entry points to ../../build/scan_range_filter/scan_range_filter.egg-info/entry_points.txt
+[2.573s] writing requirements to ../../build/scan_range_filter/scan_range_filter.egg-info/requires.txt
+[2.574s] writing top-level names to ../../build/scan_range_filter/scan_range_filter.egg-info/top_level.txt
+[2.626s] reading manifest file '../../build/scan_range_filter/scan_range_filter.egg-info/SOURCES.txt'
+[2.627s] writing manifest file '../../build/scan_range_filter/scan_range_filter.egg-info/SOURCES.txt'
+[2.627s] running build
+[2.628s] running build_py
+[2.630s] running install
+[2.639s] running install_lib
+[2.666s] running install_egg_info
+[2.695s] removing '/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter-0.0.0-py3.12.egg-info' (and everything under it)
+[2.695s] Copying ../../build/scan_range_filter/scan_range_filter.egg-info to /home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages/scan_range_filter-0.0.0-py3.12.egg-info
+[2.697s] running install_scripts
+[2.875s] Installing filter_node script to /home/sridharan/rplidar_ws/install/scan_range_filter/lib/scan_range_filter
+[2.876s] writing list of installed files to '/home/sridharan/rplidar_ws/build/scan_range_filter/install.log'
+[2.988s] Invoked command in '/home/sridharan/rplidar_ws/src/scan_range_filter' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/scan_range_filter/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/scan_range_filter/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/scan_range_filter build --build-base /home/sridharan/rplidar_ws/build/scan_range_filter/build install --record /home/sridharan/rplidar_ws/build/scan_range_filter/install.log --single-version-externally-managed

@@ -1,0 +1,9 @@
+source;share/pwm_i2c_controller/hook/pythonpath.ps1
+source;share/pwm_i2c_controller/hook/pythonpath.dsv
+source;share/pwm_i2c_controller/hook/pythonpath.sh
+source;share/pwm_i2c_controller/hook/ament_prefix_path.ps1
+source;share/pwm_i2c_controller/hook/ament_prefix_path.dsv
+source;share/pwm_i2c_controller/hook/ament_prefix_path.sh
+source;../../build/pwm_i2c_controller/share/pwm_i2c_controller/hook/pythonpath_develop.ps1
+source;../../build/pwm_i2c_controller/share/pwm_i2c_controller/hook/pythonpath_develop.dsv
+source;../../build/pwm_i2c_controller/share/pwm_i2c_controller/hook/pythonpath_develop.sh

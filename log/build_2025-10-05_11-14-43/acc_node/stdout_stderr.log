@@ -1,0 +1,32 @@
+running develop
+Removing /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc-node.egg-link (link to .)
+running egg_info
+writing ../../build/acc_node/acc_node.egg-info/PKG-INFO
+writing dependency_links to ../../build/acc_node/acc_node.egg-info/dependency_links.txt
+writing entry points to ../../build/acc_node/acc_node.egg-info/entry_points.txt
+writing requirements to ../../build/acc_node/acc_node.egg-info/requires.txt
+writing top-level names to ../../build/acc_node/acc_node.egg-info/top_level.txt
+reading manifest file '../../build/acc_node/acc_node.egg-info/SOURCES.txt'
+writing manifest file '../../build/acc_node/acc_node.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/sridharan/rplidar_ws/build/acc_node/build
+creating /home/sridharan/rplidar_ws/build/acc_node/build/lib
+creating /home/sridharan/rplidar_ws/build/acc_node/build/lib/acc_node
+copying acc_node/__init__.py -> /home/sridharan/rplidar_ws/build/acc_node/build/lib/acc_node
+copying acc_node/acc_node.py -> /home/sridharan/rplidar_ws/build/acc_node/build/lib/acc_node
+running install
+running install_lib
+creating /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node
+copying /home/sridharan/rplidar_ws/build/acc_node/build/lib/acc_node/__init__.py -> /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node
+copying /home/sridharan/rplidar_ws/build/acc_node/build/lib/acc_node/acc_node.py -> /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node
+byte-compiling /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node/acc_node.py to acc_node.cpython-312.pyc
+running install_data
+copying resource/acc_node -> /home/sridharan/rplidar_ws/install/acc_node/share/ament_index/resource_index/packages
+copying package.xml -> /home/sridharan/rplidar_ws/install/acc_node/share/acc_node
+running install_egg_info
+Copying ../../build/acc_node/acc_node.egg-info to /home/sridharan/rplidar_ws/install/acc_node/lib/python3.12/site-packages/acc_node-0.0.0-py3.12.egg-info
+running install_scripts
+Installing acc_node script to /home/sridharan/rplidar_ws/install/acc_node/bin
+writing list of installed files to '/home/sridharan/rplidar_ws/build/acc_node/install.log'

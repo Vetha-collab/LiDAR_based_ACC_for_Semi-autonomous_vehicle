@@ -1,0 +1,18 @@
+[3.371s] Invoking command in '/home/sridharan/rplidar_ws/build/lidar_cluster': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/lidar_cluster/build --no-deps symlink_data
+[4.036s] running develop
+[4.334s] running egg_info
+[4.366s] writing lidar_cluster.egg-info/PKG-INFO
+[4.366s] writing dependency_links to lidar_cluster.egg-info/dependency_links.txt
+[4.367s] writing entry points to lidar_cluster.egg-info/entry_points.txt
+[4.368s] writing requirements to lidar_cluster.egg-info/requires.txt
+[4.368s] writing top-level names to lidar_cluster.egg-info/top_level.txt
+[4.426s] reading manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+[4.430s] writing manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+[4.470s] running build_ext
+[4.474s] Creating /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar-cluster.egg-link (link to .)
+[4.475s] Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster
+[4.475s] 
+[4.475s] Installed /home/sridharan/rplidar_ws/build/lidar_cluster
+[4.475s] running symlink_data
+[4.476s] error: can't copy '/home/sridharan/rplidar_ws/build/lidar_cluster/launch/full_system.launch.py': doesn't exist or not a regular file
+[5.354s] Invoked command in '/home/sridharan/rplidar_ws/build/lidar_cluster' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/sridharan/rplidar_ws/build/lidar_cluster/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sridharan/rplidar_ws/build/lidar_cluster/build --no-deps symlink_data

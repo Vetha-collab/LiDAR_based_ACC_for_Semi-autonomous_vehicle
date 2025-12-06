@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing lidar_cluster.egg-info/PKG-INFO
+writing dependency_links to lidar_cluster.egg-info/dependency_links.txt
+writing entry points to lidar_cluster.egg-info/entry_points.txt
+writing requirements to lidar_cluster.egg-info/requires.txt
+writing top-level names to lidar_cluster.egg-info/top_level.txt
+reading manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+writing manifest file 'lidar_cluster.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sridharan/rplidar_ws/install/lidar_cluster/lib/python3.12/site-packages/lidar-cluster.egg-link (link to .)
+Installing scan_cluster script to /home/sridharan/rplidar_ws/install/lidar_cluster/lib/lidar_cluster
+
+Installed /home/sridharan/rplidar_ws/build/lidar_cluster
+running symlink_data
+error: can't copy '/home/sridharan/rplidar_ws/build/lidar_cluster/launch/full_system.launch.py': doesn't exist or not a regular file

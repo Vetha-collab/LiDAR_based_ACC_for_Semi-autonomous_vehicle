@@ -1,0 +1,15 @@
+source;share/acc_node/hook/path.ps1
+source;share/acc_node/hook/path.dsv
+source;share/acc_node/hook/path.sh
+source;share/acc_node/hook/pythonpath.ps1
+source;share/acc_node/hook/pythonpath.dsv
+source;share/acc_node/hook/pythonpath.sh
+source;share/acc_node/hook/pythonscriptspath.ps1
+source;share/acc_node/hook/pythonscriptspath.dsv
+source;share/acc_node/hook/pythonscriptspath.sh
+source;share/acc_node/hook/ament_prefix_path.ps1
+source;share/acc_node/hook/ament_prefix_path.dsv
+source;share/acc_node/hook/ament_prefix_path.sh
+source;../../build/acc_node/share/acc_node/hook/pythonpath_develop.ps1
+source;../../build/acc_node/share/acc_node/hook/pythonpath_develop.dsv
+source;../../build/acc_node/share/acc_node/hook/pythonpath_develop.sh

@@ -1,0 +1,86 @@
+[0.059s] Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sridharan/rplidar_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sridharan/rplidar_ws/install/sllidar_ros2
+[0.194s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.819s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.906s] -- Found rclcpp: 28.1.12 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.013s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.048s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.093s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.134s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.317s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.323s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.488s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.632s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.762s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[2.010s] -- Configuring done (1.9s)
+[2.094s] -- Generating done (0.1s)
+[2.130s] -- Build files have been written to: /home/sridharan/rplidar_ws/build/sllidar_ros2
+[2.152s] Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sridharan/rplidar_ws/src/sllidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sridharan/rplidar_ws/install/sllidar_ros2
+[2.155s] Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sridharan/rplidar_ws/build/sllidar_ros2 -- -j4 -l4
+[2.303s] [ 10%] Built target sllidar_client
+[2.349s] [100%] Built target sllidar_node
+[2.382s] Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sridharan/rplidar_ws/build/sllidar_ros2 -- -j4 -l4
+[2.410s] Invoking command in '/home/sridharan/rplidar_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sridharan/rplidar_ws/build/sllidar_ros2
+[2.430s] -- Install configuration: ""
+[2.430s] -- Execute custom install script
+[2.431s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/build/.built_by
+[2.431s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/build/COLCON_IGNORE
+[2.432s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/.colcon_install_layout
+[2.432s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/COLCON_IGNORE
+[2.432s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/_local_setup_util_ps1.py
+[2.432s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/_local_setup_util_sh.py
+[2.432s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/local_setup.bash
+[2.433s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/local_setup.ps1
+[2.433s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/local_setup.sh
+[2.433s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/local_setup.zsh
+[2.434s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/setup.bash
+[2.434s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/setup.ps1
+[2.437s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/setup.sh
+[2.437s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/install/setup.zsh
+[2.437s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/log/COLCON_IGNORE
+[2.438s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/log/build_2025-08-17_21-18-29/events.log
+[2.438s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/log/build_2025-08-17_21-18-29/logger_all.log
+[2.438s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py
+[2.440s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py
+[2.440s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py
+[2.441s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py
+[2.441s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py
+[2.441s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py
+[2.442s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py
+[2.442s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py
+[2.443s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py
+[2.443s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py
+[2.443s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py
+[2.444s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py
+[2.444s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py
+[2.445s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py
+[2.445s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py
+[2.445s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py
+[2.445s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py
+[2.446s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz
+[2.447s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node
+[2.447s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client
+[2.448s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2
+[2.448s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2
+[2.448s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh
+[2.448s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv
+[2.449s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh
+[2.449s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv
+[2.449s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash
+[2.449s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh
+[2.450s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh
+[2.450s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv
+[2.450s] -- Symlinking: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv
+[2.475s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2
+[2.476s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.476s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.476s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake
+[2.476s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake
+[2.477s] -- Up-to-date symlink: /home/sridharan/rplidar_ws/install/sllidar_ros2/share/sllidar_ros2/package.xml
+[2.482s] Invoked command in '/home/sridharan/rplidar_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sridharan/rplidar_ws/install/pwm_i2c_controller:/home/sridharan/rplidar_ws/install/lidar_cluster:/home/sridharan/rplidar_ws/install/scan_range_filter:/home/sridharan/rplidar_ws/install/acc_node:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sridharan/rplidar_ws/build/sllidar_ros2
